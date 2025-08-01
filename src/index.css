@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@import "@fortawesome/fontawesome-free/css/all.css";
+
+/* App specific styles */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.4;
+}
+
+/* Custom utility classes - add your project-specific styles here */
+
+/* Home indicator styling */
+.home-indicator {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+/* Labubu app global styles */
+.labubu-app {
+  background-color: rgba(241, 242, 246, 1);
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+/* Ensure links don't have underline */
+a {
+  text-decoration: none;
+}
+
+/* Scrollbar styling for horizontal scroll */
+.overflow-x-auto::-webkit-scrollbar {
+  height: 2px;
+}
+
+.overflow-x-auto::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.overflow-x-auto::-webkit-scrollbar-thumb {
+  background-color: rgba(163, 136, 238, 0.3);
+  border-radius: 3px;
+}
